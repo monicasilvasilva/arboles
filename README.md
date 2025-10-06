@@ -2,10 +2,19 @@
 
 **Objetivo:** Implementar un Árbol Binario de Búsqueda (ABB) que permita **insertar**, **recorrer en inorden** y **buscar** números desde un **menú en consola**, para comprender la estructura y funcionamiento de los árboles binarios.
 
-## ¿Qué es un Árbol Binario de Búsqueda?
+## ¿Qué es un Árbol Binario?
 
-Un **árbol binario** es una estructura de datos donde cada nodo tiene como máximo dos hijos: **izquierdo** y **derecho**.  
-Un **Árbol Binario de Búsqueda (ABB)** mantiene un **orden**:
+Un **árbol binario** Es una estructura de datos en la que cada nodo puede tener máximo dos hijos; uno izquierdo y uno derecho.
+
+## Partes básicas:
+-Raiz(root): el nodo de arriba, el primero \
+-Hijo izquierdo y derecho: son los nodos conectados haca abajo desde un nodo\
+-Altura: cuántos niveles tiene el árbol desde la raíz hasta la hoja más lejana.\
+-Subárbol: cualquier nodo con todos sus descendientes.\
+-Hoja (leaf): nodo sin hijos.\
+
+Para recorrer un árbol binario puedes hacerlo de cuatro maneras: en preorden ves primero el nodo, luego el hijo izquierdo y después el derecho; en inorden visitas izquierdo, luego el nodo y al final derecho (en un BST queda ordenado) el cual sería un árbol binario de búsqueda (BST); en postorden recorres izquierdo y derecho terminando con el nodo;  por niveles lees de arriba hacia abajo, nivel por nivel, usando una cola. Cada orden sirve según cuándo necesites procesar cada nodo.
+
 
 - Los valores del **subárbol izquierdo** son **menores** que la clave del nodo.
 - Los valores del **subárbol derecho** son **mayores** que la clave del nodo.
@@ -44,3 +53,7 @@ javac Main.java
 
 # 2) Ejecutar
 java Main
+```
+## Captura de pantalla del código
+![ejecucion-en-code.png](ejecucion-en-code.png)
+<img width="1383" height="620" alt="Captura de pantalla 2025-09-21 a la(s) 7 30 04 p m" src="" />
