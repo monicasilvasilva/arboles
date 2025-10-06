@@ -56,4 +56,4 @@ java Main
 ```
 ## Captura de pantalla del código
 ![ejecucion-en-code.png](ejecucion-en-code.png)
-<img width="1383" height="620" alt="Captura de pantalla 2025-09-21 a la(s) 7 30 04 p m" src="" />
+![ejecucion-en-code.png](ejecucion-en-code-2.png)
